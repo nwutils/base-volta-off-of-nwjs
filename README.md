@@ -1,5 +1,19 @@
 # base-volta-off-of-nwjs
 
+
+* * *
+
+
+## DEPRECATED
+
+Volta is no longer maintained, so this tool is deprecated.
+
+Migrate to [`base-devengines-off-of-nwjs`](https://github.com/nwutils/base-devengines-off-of-nwjs) which is a standards-compliant approach as a replacement for the proprietary and now defunct Volta. You can replace Volta locally with [Proto](https://github.com/TheJaredWilcurt/blog/discussions/41), which does the same thing, is maintained, and supports `devEngines`.
+
+
+* * *
+
+
 [![npm](https://img.shields.io/npm/v/base-volta-off-of-nwjs)](https://www.npmjs.com/package/base-volta-off-of-nwjs)
 
 Updates the Volta config in your `package.json` so your Node.js version will match the version of Node.js built in to NW.js.
