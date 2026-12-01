@@ -1,6 +1,6 @@
 {
   "name": "base-volta-off-of-nwjs",
-  "version": "1.0.6",
+  "version": "2.0.0",
   "main": "index.js",
   "type": "module",
   "bin": "./index.js",
@@ -47,5 +47,15 @@
   "volta": {
     "node": "26.13.1",
     "npm": "12.2.3"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.14.0"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": "12.2.3"
+    }
   }
 }
