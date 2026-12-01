@@ -1,8 +1,8 @@
 import pluginJs from '@eslint/js';
 import tjwBase from 'eslint-config-tjw-base';
-import tjwImport from 'eslint-config-tjw-import';
+import tjwImport from 'eslint-config-tjw-import-x';
 import tjwJest from 'eslint-config-tjw-jest';
-import pluginImport from 'eslint-plugin-import';
+import pluginImport from 'eslint-plugin-import-x';
 import pluginJest from 'eslint-plugin-jest';
 
 export default [
@@ -12,10 +12,11 @@ export default [
   tjwBase.configs.recommended,
   tjwImport,
   tjwJest.configs.recommended,
+
   {
     // project specific rules/settings
     languageOptions: {
-      ecmaVersion: 2025,
+      ecmaVersion: 2026,
       globals: {
         vi: true
       }
