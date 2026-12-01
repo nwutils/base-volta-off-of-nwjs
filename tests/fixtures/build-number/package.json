@@ -3,5 +3,8 @@
   "private": true,
   "devDependencies": {
     "nw": "0.94.1-1"
+  },
+  "allowScripts": {
+    "nw@0.94.1-1": true
   }
 }
