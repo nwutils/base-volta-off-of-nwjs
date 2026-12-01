@@ -45,17 +45,7 @@
   },
   "homepage": "https://github.com/nwutils/base-volta-off-of-nwjs#readme",
   "volta": {
-    "node": "26.13.1",
+    "node": "26.14.0",
     "npm": "12.2.3"
-  },
-  "devEngines": {
-    "runtime": {
-      "name": "node",
-      "version": "26.14.0"
-    },
-    "packageManager": {
-      "name": "npm",
-      "version": "12.2.3"
-    }
   }
 }
