@@ -13,7 +13,7 @@ jobs:
 
     steps:
     - uses: actions/checkout@v7
-    - uses: volta-cli/action@v4.2.1
+    - uses: volta-cli/action@v5.0.0
     - run: node -v
     - run: npm -v
     - run: npm ci
