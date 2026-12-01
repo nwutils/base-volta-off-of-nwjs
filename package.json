@@ -1,6 +1,6 @@
 {
   "name": "base-volta-off-of-nwjs",
-  "version": "1.0.6",
+  "version": "2.0.0",
   "main": "index.js",
   "type": "module",
   "bin": "./index.js",
@@ -45,7 +45,7 @@
   },
   "homepage": "https://github.com/nwutils/base-volta-off-of-nwjs#readme",
   "volta": {
-    "node": "26.13.1",
+    "node": "26.14.0",
     "npm": "12.2.3"
   }
 }
